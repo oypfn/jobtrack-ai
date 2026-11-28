@@ -1,4 +1,4 @@
-# JobTrack AI
+# JobTrack
 
 A career-search workspace to organize applications, stages and job-search progress.
 
@@ -8,7 +8,7 @@ Responsive React + TypeScript frontend with application creation, pipeline stage
 ## Run locally
 
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
@@ -26,11 +26,10 @@ npm run build
 - [x] Domain helpers and unit tests
 - [ ] Backend API, database and secure authentication
 - [ ] Interview calendar and reminders
-- [ ] CV parsing and explainable job-description matching
 - [ ] Privacy controls, export and deletion
 - [ ] End-to-end tests and deployment
 
-## Responsible AI
-AI suggestions must be explainable and editable, never make hiring decisions. CV and job data are personal information. Do not upload personal documents until authentication, retention, consent and provider data-handling policies are implemented.
+## Local data
+Application records are stored in this browser. Use **Export data** to download a JSON copy. Clearing browser data removes the local records.
 
 No license has been selected.
